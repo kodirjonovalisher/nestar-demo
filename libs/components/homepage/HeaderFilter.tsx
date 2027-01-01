@@ -1,12 +1,12 @@
 import { Box, Stack } from "@mui/material";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 
-const Headerfilter = () => {
+const HeaderFilter = () => {
     return (
         <>
-            <Stack className="search-box">
+            <Stack className={"search-box"}>
                 <Stack className={"select-box"}>
-                    <Box component={"div"} className="box on">
+                    <Box component={"div"} className={"box on"}>
                         <span>Location</span>
                         <ExpandMoreIcon />
                     </Box>
@@ -25,7 +25,7 @@ const Headerfilter = () => {
                         <span>Advanced</span>
                     </Box>
                     <Box className={"search-btn"}>
-                        <img src="/img/icons/search_white.svg" alt="" />
+                        <img src="/img/icons/search_white.svg" />
                     </Box>
                 </Stack>
             </Stack>
@@ -33,4 +33,4 @@ const Headerfilter = () => {
     );
 };
 
-export default Headerfilter;
+export default HeaderFilter;
